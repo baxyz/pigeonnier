@@ -9,7 +9,7 @@
 # the devcontainer refuses. That works because the binary only needs GTK, libadwaita and the C
 # library, which the GNOME runtime carries in newer, compatible versions.
 #
-# The bundle lands in /workspaces/.dev/dist (set PIGEONNIER_DIST to put it elsewhere). That folder is
+# The bundle lands in /workspaces/kyber/dist (set PIGEONNIER_DIST to put it elsewhere). That folder is
 # a bind mount of the Docker host, which need not be the desktop that runs flatpak: the closing
 # message names the Docker host and the folder's path there.
 
@@ -20,7 +20,7 @@ RUNTIME_VERSION=51
 FLATHUB=https://dl.flathub.org/repo/flathub.flatpakrepo
 
 root=$(cd "$(dirname "$0")/.." && pwd -P)
-dist=${PIGEONNIER_DIST:-/workspaces/.dev/dist}
+dist=${PIGEONNIER_DIST:-/workspaces/kyber/dist}
 work="$root/target/flatpak"
 
 # What a rebuilt devcontainer lacks.

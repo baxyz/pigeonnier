@@ -1,6 +1,6 @@
 # AGENTS.md — baxyz `pigeonnier`
 
-This repository inherits the [canonical workspace rules](https://github.com/baxyz/.dev/blob/main/AGENTS.md). Only project-specific details are documented here.
+This repository inherits the [canonical workspace rules](https://github.com/baxyz/kyber/blob/main/AGENTS.md). Only project-specific details are documented here.
 
 ## Scope
 
@@ -53,7 +53,7 @@ cargo fmt --all --check
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
 cargo deny check
-packaging/build-flatpak.sh   # the bundle, in /workspaces/.dev/dist
+packaging/build-flatpak.sh   # the bundle, in /workspaces/kyber/dist
 ```
 
 `flatpak-builder` cannot run here (the devcontainer refuses its sandbox), so the script compiles the
