@@ -21,11 +21,11 @@ In the devcontainer, one command builds the Flatpak bundle:
 packaging/build-flatpak.sh
 ```
 
-It lands in `/workspaces/.dev/dist`, which the host sees as `~/projects/baxyz/.dev/dist`. On the
+It lands in `/workspaces/kyber/dist`, which the host sees as `~/projects/baxyz/kyber/dist`. On the
 host, one command installs it, or updates it:
 
 ```bash
-flatpak install --user --reinstall -y ~/projects/baxyz/.dev/dist/pigeonnier.flatpak
+flatpak install --user --reinstall -y ~/projects/baxyz/kyber/dist/pigeonnier.flatpak
 ```
 
 The first installation also downloads the GNOME 51 runtime from Flathub. Pigeonnier then appears
